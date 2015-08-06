@@ -1,4 +1,5 @@
-# puntos abiertos (6.8.15):
+# Puntos de trabajo
+## puntos abiertos (6.8.15):
 - falta madmex v4.3.1
 - module recuperacion:
   - Base T1/T2 var total_sitios missing (pero generado)
